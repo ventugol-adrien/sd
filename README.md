@@ -1,8 +1,14 @@
 # sd
 
-The central project contains the `sd-models`, `sd-core`, and `sd-instruments`
-Python packages. Build source distributions and wheels for all three from this
-directory with:
+## Latest releases
+
+- [sd-models](https://github.com/ventugol-adrien/sd-models/releases/latest)
+- [sd-core](https://github.com/ventugol-adrien/sd-core/releases/latest)
+- [sd-instruments](https://github.com/ventugol-adrien/sd-instruments/releases/latest)
+
+## Build
+
+Build source distributions and wheels for all three packages from this directory with:
 
 ```sh
 bash build-all.sh

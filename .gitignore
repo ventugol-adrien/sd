@@ -1,0 +1,5 @@
+/sd-core/
+/sd-models/
+/sd-instruments/
+/dist/
+/tunableop_results*.csv

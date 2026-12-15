@@ -23,3 +23,16 @@ the pre-push version, the workflow creates `v<version>` at the pushed commit
 and uses that commit's message as the GitHub Release notes. A rerun can update
 the notes for that same commit but cannot reuse another commit's tag.
 Branch creation and unchanged versions skip publishing.
+
+To publish the initial commits once, run this after the shared workflow and
+all three callers are on `main` (the default branch in each child):
+
+```sh
+for repo in sd-models sd-core sd-instruments; do
+    gh workflow run release.yml --repo "ventugol-adrien/$repo" --ref main || break
+done
+```
+
+Manual runs build the first commit on main's first-parent history and use its
+version and message. They skip publishing if any `v` followed by a digit tag
+already exists. Normal pushes still require a version change.

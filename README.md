@@ -5,10 +5,13 @@
 - [sd-models](https://github.com/ventugol-adrien/sd-models/releases/latest)
 - [sd-core](https://github.com/ventugol-adrien/sd-core/releases/latest)
 - [sd-instruments](https://github.com/ventugol-adrien/sd-instruments/releases/latest)
+- [sd-router](https://github.com/ventugol-adrien/sd-router/releases/latest)
 
 ## Build
 
-Build source distributions and wheels for all three packages from this directory with:
+See [sd-router](sd-router/README.md) for the shared CLI and HTTP daemon.
+
+Build source distributions and wheels for all four packages from this directory with:
 
 ```sh
 bash build-all.sh

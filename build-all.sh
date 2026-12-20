@@ -2,7 +2,7 @@
 set -euo pipefail
 
 root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-packages=(sd-models sd-core sd-instruments)
+packages=(sd-models sd-core sd-instruments sd-router)
 
 if ! command -v uv >/dev/null 2>&1; then
     printf 'uv is required to build the packages\n' >&2
